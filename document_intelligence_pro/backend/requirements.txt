@@ -1,0 +1,10 @@
+django
+djangorestframework
+gunicorn
+whitenoise
+selenium
+webdriver-manager
+faiss-cpu
+sentence-transformers
+requests
+mysqlclient
